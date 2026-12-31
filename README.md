@@ -56,6 +56,8 @@ sudo ./install.sh
 
 The dashboard is on port 8000. The full manual is `README.md` in the archive, or `/usr/share/doc/py-mon/README.md` after installation. SHA256 sums are in the [release notes](https://github.com/Techa13/downloads/releases/tag/py-mon-v2.8.0).
 
+**License:** free for personal and business use, see [LICENSE.txt](py-mon/LICENSE.txt). py-mon includes open source components, see [THIRD-PARTY-LICENSES.txt](py-mon/THIRD-PARTY-LICENSES.txt).
+
 ## Problems and suggestions
 
 Open an [issue](https://github.com/Techa13/downloads/issues) and include the program name and version. Issues are public: do not post passwords, keys, server addresses or your `termnik.json`.

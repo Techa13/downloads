@@ -1,0 +1,17 @@
+py-mon
+Copyright (c) 2026 Nikola Damnjanovic. All rights reserved.
+
+1. You may use py-mon free of charge, for personal and business purposes,
+   on any number of computers.
+2. You may share unmodified copies of py-mon free of charge, together with
+   this file and THIRD-PARTY-LICENSES.txt. You may not sell it.
+3. Parts of py-mon are delivered as readable source code. You may read it and
+   change it for your own use, but this license gives no right to publish or
+   share changed copies, or to use the code in other software.
+4. py-mon includes open source components. They are covered by their own
+   licenses, listed in THIRD-PARTY-LICENSES.txt, and nothing here limits the
+   rights those licenses give you.
+
+PY-MON IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+TO THE EXTENT PERMITTED BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY DAMAGE OR
+LOSS OF DATA ARISING FROM ITS USE.
