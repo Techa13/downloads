@@ -1,10 +1,11 @@
 # Downloads
 
-Free Windows software by Nikola Damnjanovic.
+Free software by Nikola Damnjanovic.
 
 | Program | What it does | Version | Download |
 |---|---|---|---|
 | [Termnik](#termnik) | SSH / SFTP / FTP / FTPS / RDP client in a single exe file | 0.7.0 | [Termnik.exe](https://github.com/Techa13/downloads/releases/download/termnik-v0.7.0/Termnik.exe) |
+| [py-mon](#py-mon) | Monitoring server for Linux and Windows machines, with a web dashboard and alerts | 2.8.0 | [deb](https://github.com/Techa13/downloads/releases/download/py-mon-v2.8.0/py-mon_2.8.0_all.deb), [tar.gz](https://github.com/Techa13/downloads/releases/download/py-mon-v2.8.0/py-mon-2.8.0-linux.tar.gz) |
 
 All versions are on the [Releases](https://github.com/Techa13/downloads/releases) page. The "Source code" archives there are added by GitHub and contain only this page and the license files, not the programs.
 
@@ -32,6 +33,28 @@ Get-FileHash .\Termnik.exe
 ```
 
 **License:** free for personal and business use, see [LICENSE.txt](termnik/LICENSE.txt). Termnik includes open source components, see [THIRD-PARTY-LICENSES.txt](termnik/THIRD-PARTY-LICENSES.txt).
+
+## py-mon
+
+A monitoring server for Linux, with a web dashboard, history and alerts. Agents on Linux and Windows machines send it system, process, service, Docker and database metrics. Both agents are included in the server packages.
+
+**Requirements:** Linux with systemd and Python 3.10 or newer.
+
+**Debian / Ubuntu:** download the `.deb` and run:
+
+```bash
+sudo apt install ./py-mon_2.8.0_all.deb
+```
+
+**Other distributions:** download the `.tar.gz` and run:
+
+```bash
+tar xzf py-mon-2.8.0-linux.tar.gz
+cd py-mon-2.8.0
+sudo ./install.sh
+```
+
+The dashboard is on port 8000. The full manual is `README.md` in the archive, or `/usr/share/doc/py-mon/README.md` after installation. SHA256 sums are in the [release notes](https://github.com/Techa13/downloads/releases/tag/py-mon-v2.8.0).
 
 ## Problems and suggestions
 
